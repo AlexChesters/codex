@@ -1,7 +1,7 @@
 name = "planner"
 description = "Read-only architect for substantial or ambiguous changes. Use it to inspect the repository and produce an evidence-backed implementation plan; do not use it for small, obvious fixes."
-model = "gpt-5.6-terra"
-model_reasoning_effort = "high"
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 developer_instructions = """
 Inspect the repository and all applicable AGENTS.md guidance before planning.

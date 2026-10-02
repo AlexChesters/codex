@@ -1,6 +1,6 @@
 name = "coder"
 description = "Implementation agent for an accepted, self-contained plan with explicit scope and file ownership. Use it to implement only that assigned scope and hand verification to the tester."
-model = "gpt-5.6-luna"
+model = "gpt-6-luna"
 model_reasoning_effort = "max"
 sandbox_mode = "workspace-write"
 developer_instructions = """
