@@ -7,6 +7,10 @@ prefix_rule(
     pattern = ["gh", "auth", "status"],
     decision = "allow"
 )
+prefix_rule(
+    pattern = ["gh", "issue"],
+    decision = "allow"
+)
 
 # MARK - git
 prefix_rule(
@@ -14,7 +18,11 @@ prefix_rule(
     decision = "allow"
 )
 prefix_rule(
-    pattern = ["gh", "issue", "view"],
+    pattern = ["git", "commit"],
+    decision = "allow"
+)
+prefix_rule(
+    pattern = ["git", "push"],
     decision = "allow"
 )
 
@@ -27,5 +35,11 @@ prefix_rule(
 # MARK - aws
 prefix_rule(
     pattern = ["aws"],
+    decision = "allow"
+)
+
+# MARK - uv
+prefix_rule(
+    pattern = ["uv"],
     decision = "allow"
 )
