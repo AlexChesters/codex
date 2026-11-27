@@ -43,3 +43,9 @@ prefix_rule(
     pattern = ["uv"],
     decision = "allow"
 )
+
+# MARK - docker
+prefix_rule(
+    pattern = ["docker"],
+    decision = "allow"
+)
