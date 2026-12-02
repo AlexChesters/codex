@@ -25,6 +25,10 @@ prefix_rule(
     pattern = ["git", "push"],
     decision = "allow"
 )
+prefix_rule(
+    pattern = ["git", "switch"],
+    decision = "allow"
+)
 
 # MARK - make
 prefix_rule(
