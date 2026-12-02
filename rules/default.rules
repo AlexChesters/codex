@@ -1,32 +1,12 @@
 # MARK - gh
 prefix_rule(
-    pattern = ["gh", "pr"],
-    decision = "allow"
-)
-prefix_rule(
-    pattern = ["gh", "auth", "status"],
-    decision = "allow"
-)
-prefix_rule(
-    pattern = ["gh", "issue"],
+    pattern = ["gh"],
     decision = "allow"
 )
 
 # MARK - git
 prefix_rule(
-    pattern = ["git", "status"],
-    decision = "allow"
-)
-prefix_rule(
-    pattern = ["git", "commit"],
-    decision = "allow"
-)
-prefix_rule(
-    pattern = ["git", "push"],
-    decision = "allow"
-)
-prefix_rule(
-    pattern = ["git", "switch"],
+    pattern = ["git"],
     decision = "allow"
 )
 
