@@ -1,6 +1,6 @@
 # MARK - gh
 prefix_rule(
-    pattern = ["gh", "pr", "view"],
+    pattern = ["gh", "pr"],
     decision = "allow"
 )
 prefix_rule(
