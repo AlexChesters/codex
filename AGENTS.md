@@ -34,3 +34,6 @@ out-of-band if the session on this machine has expired
 - Use YAML for CloudFormation templates with a `.yml` file extension
 - Do not include blank lines between resources
 - Prefer short form for CloudFormation functions where possible (`!Sub` instead of `!Fn::Sub`)
+
+## JavaScript/TypeScript
+- Prefer TypeScript over JavaScript
