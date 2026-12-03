@@ -15,6 +15,9 @@
 
 ## AWS
 - Prefer `eu-west-1` unless another region is specified by the user or required due to service availability
+- Use named profiles to access AWS accounts
+- AWS Identiy Center is used to access AWS accounts, prompt the user to authenticate with Identity Center
+out-of-band if the session on this machine has expired
 
 ## Python
 - Avoid creating very large Python files
